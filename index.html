@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Kopi Senja | Racikan Tangan, Tradisi Nusantara</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    
+    <!-- Material Symbols Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Custom Style Sheet -->
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface-custom">
+    <!-- Paper Grain Visual Effect Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Responsive Top Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom py-3" aria-label="Navigasi Utama">
+        <div class="container-fluid max-w-container-max padding-desktop">
+            <a class="navbar-brand font-headline-xl italic text-primary-custom tracking-tight py-0" href="#">Kopi Senja</a>
+            
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigasi">
+                <span class="material-symbols-outlined text-primary-custom fs-2">menu</span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-between align-items-center" id="navbarContent">
+                <!-- Navigation Menu Links -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3 gap-lg-4 text-center text-lg-start">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom font-body-md" href="#origin-section">Kriya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom font-body-md" href="#pilihan-rasa-section">Sangrai Tangan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom font-body-md" href="#how-brewed-section">Alat Tradisional</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom font-body-md" href="#testimonials-section">Catatan Perjalanan</a>
+                    </li>
+                </ul>
+                
+                <!-- Search Box and Cart/Profile Triggers -->
+                <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-3 mt-3 mt-lg-0">
+                    
+                    <button class="btn p-1 border-0 cart-badge-container position-relative text-primary-custom" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Buka Keranjang Belanja">
+                        <span class="material-symbols-outlined fs-4">shopping_cart</span>
+                    </button>
+                    
+                    <button class="btn p-1 border-0 text-primary-custom" data-bs-toggle="modal" data-bs-target="#accountModal" aria-label="Buka Menu Akun">
+                        <span class="material-symbols-outlined fs-4">account_circle</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-5 mt-4">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img class="hero-image" alt="Biji kopi sumatera disangrai di atas meja kayu dengan pencahayaan hangat sore hari" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSv5pSP7r7x9wDXXQFZIgyw86yCYnrYQYN4PkUV3dmE_GhoMjtZZdVRV7-unhqenPexuTSP2j6gtBXRfvgO_0SI3fAqTJe2kh4E-LzNmGDE__kLnKW96HalxUazbPJ0eJ3fOAV8VLJ0kuXVwdDbCT7DkTg8XYRCvjo6cLW4NFPrhWV49WMifRKhHBQBDPGzE8JGam_dUNxMEprR8llARh_Zogzknufa1jgL04M5qMlwyxi8YiFgS4b"/>
+            <div class="hero-overlay"></div>
+            <div class="container-fluid max-w-container-max padding-desktop hero-content text-white">
+                <div class="row">
+                    <div class="col-lg-8 col-xl-7">
+                        <span class="d-inline-block px-4 py-2 border border-primary-fixed-dim text-primary-fixed-dim rounded-pill font-label-md uppercase tracking-wider mb-4 italic">Sejak 2014 • Racikan Tangan</span>
+                        <h1 class="font-headline-xl text-white mb-4 italic">Kehangatan Tradisi dalam Setiap Tegukan</h1>
+                        <p class="font-body-lg text-white-50 mb-5 max-w-lg leading-relaxed">Menghubungkan Anda dengan jiwa perkebunan kopi Nusantara melalui proses sangrai tradisional dan kurasi biji paling autentik.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#pilihan-rasa-section" class="btn btn-custom-secondary px-5 py-3 rough-border text-uppercase tracking-widest fw-bold text-decoration-none">Temukan Rasa</a>
+                            <a href="#kisah-kami-section" class="btn btn-custom-outline-white px-5 py-3 text-uppercase tracking-widest fw-bold italic text-decoration-none">Kisah Kami</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Coffee Origin (Rustic Cards) -->
+        <section id="origin-section" class="py-5 bg-surface-custom">
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5">
+                    <div class="mb-3 mb-md-0">
+                        <h2 class="font-headline-xl text-primary-custom mb-2 italic">Akar Rasa Nusantara</h2>
+                        <p class="font-body-md text-on-surface-variant-custom italic mb-0">Kisah dari tanah vulkanik dan tangan-tangan tulus petani lokal.</p>
+                    </div>
+                    <div>
+                        <button type="button" class="btn p-0 text-secondary-custom fw-bold d-inline-flex align-items-center gap-2 artisanal-underline pb-1 border-0 bg-transparent" data-bs-toggle="modal" data-bs-target="#originMapModal" aria-label="Buka Peta Origin Interaktif">
+                            Jelajahi Peta Origin <span class="material-symbols-outlined">map</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="row" id="origin-cards-container">
+                    <!-- Origin cards are rendered dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories (Paper Texture Style) -->
+        <section class="bg-surface-low wood-texture py-5 border-top border-bottom border-outline-variant-custom">
+            <div class="container-fluid max-w-container-max padding-desktop text-center mb-5">
+                <h2 class="font-headline-xl text-primary-custom italic mb-3">Karakter Sangrai</h2>
+                <div class="bg-secondary-custom mx-auto opacity-25" style="width: 120px; height: 3px;"></div>
+            </div>
+            
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <div class="row row-cols-2 row-cols-lg-4 g-4 justify-content-center">
+                    <div class="col">
+                        <div class="roast-card group" data-category="light">
+                            <div class="roast-card-icon rough-border">
+                                <span class="material-symbols-outlined">wb_sunny</span>
+                            </div>
+                            <span class="font-headline-md text-primary-custom italic text-center">Light Roast</span>
+                            <p class="font-caption text-on-surface-variant-custom italic mt-1 mb-0 text-center">Cerah &amp; Asam Buah</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col">
+                        <div class="roast-card group" data-category="medium">
+                            <div class="roast-card-icon rough-border">
+                                <span class="material-symbols-outlined">brightness_6</span>
+                            </div>
+                            <span class="font-headline-md text-primary-custom italic text-center">Medium Roast</span>
+                            <p class="font-caption text-on-surface-variant-custom italic mt-1 mb-0 text-center">Seimbang &amp; Gurih</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col">
+                        <div class="roast-card group" data-category="dark">
+                            <div class="roast-card-icon rough-border">
+                                <span class="material-symbols-outlined">dark_mode</span>
+                            </div>
+                            <span class="font-headline-md text-primary-custom italic text-center">Dark Roast</span>
+                            <p class="font-caption text-on-surface-variant-custom italic mt-1 mb-0 text-center">Tebal &amp; Smokey</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col">
+                        <div class="roast-card group" data-category="cold-brew">
+                            <div class="roast-card-icon rough-border">
+                                <span class="material-symbols-outlined">ac_unit</span>
+                            </div>
+                            <span class="font-headline-md text-primary-custom italic text-center">Cold Brew</span>
+                            <p class="font-caption text-on-surface-variant-custom italic mt-1 mb-0 text-center">Halus &amp; Dingin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers (Artisanal Display) -->
+        <section id="pilihan-rasa-section" class="py-5 bg-surface-custom">
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <h2 class="font-headline-xl text-primary-custom text-center mb-5 italic">Pilihan Terpilih Pekan Ini</h2>
+                <div class="row g-4" id="products-grid-container">
+                    <!-- Best Seller products are rendered dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Banner (Terracotta Theme) -->
+        <section class="py-5 bg-surface-custom">
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <div class="bg-secondary-custom text-on-secondary rough-border overflow-hidden shadow-lg">
+                    <div class="row align-items-stretch g-0">
+                        <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center hero-content">
+                            <div>
+                                <span class="font-label-md bg-primary-container-custom px-3 py-1 text-primary-fixed italic uppercase tracking-wider">Gawai Sangrai</span>
+                            </div>
+                            <h2 class="font-headline-xl text-white mt-4 mb-3 italic leading-tight">Rayakan Panen: Beli 2 Gratis 1</h2>
+                            <p class="font-body-lg text-white-50 max-w-lg mb-4 italic">Penghargaan untuk ketulusan rasa. Berlaku untuk seluruh koleksi Single Origin sangrai tangan kami hingga purnama mendatang.</p>
+                            <div>
+                                <a href="#pilihan-rasa-section" class="btn btn-custom-primary px-4 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold text-decoration-none">Ambil Penawaran</a>
+                            </div>
+                        </div>
+                        <div class="col-md-5 promo-image-container">
+                            <img class="w-100 h-100 object-fit-cover" alt="Tiga tas kemasan kopi cokelat berjejer di samping cangkir kopi hitam mengepul" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp27_xRlJOwsptLnf2ezL4eYRkPXn8abXxJa7MVsQfkcW9KlQuNYeH5hIdvCFmKnVMGwsIPZcwHn4YvXkrT-wJviCVvXcRVSIY0-cMAFckyxfX5qbChc2p3PJ7kB5of5revRvrihWZUgDnU7kPsd3OoirD013AqF3ihHnzjTmYCf3x-f7iRZvrqc7Wxc0sYgAj_gnWh-0PIxEqBNiFvQ0ohfiLTllYsp9pYTvAyCZOD66CVyvYb43O"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It's Brewed (Artisanal Steps) -->
+        <section id="how-brewed-section" class="py-5 bg-surface-highest wood-texture border-top border-bottom border-outline-variant-custom">
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <div class="text-center mb-5">
+                    <h2 class="font-headline-xl text-primary-custom mb-3 italic">Sentuhan Tangan, Jiwa Kopi</h2>
+                    <p class="font-body-md text-on-surface-variant-custom max-w-2xl mx-auto italic mb-0">Kami menjaga setiap detik proses secara tradisional untuk mengunci kemurnian rasa dari tanah asal.</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6 text-center d-flex flex-column align-items-center">
+                        <div class="step-circle rounded-circle rough-border font-headline-xl">1</div>
+                        <h4 class="font-headline-md text-primary-custom mb-2 italic">Petik Selektif</h4>
+                        <p class="font-caption text-on-surface-variant-custom leading-relaxed mb-0">Hanya buah merah sempurna yang dipetik tangan satu per satu oleh mitra petani kami.</p>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6 text-center d-flex flex-column align-items-center">
+                        <div class="step-circle rounded-circle rough-border font-headline-xl">2</div>
+                        <h4 class="font-headline-md text-primary-custom mb-2 italic">Sangrai Klasik</h4>
+                        <p class="font-caption text-on-surface-variant-custom leading-relaxed mb-0">Disangrai dalam batch kecil dengan intuisi master roaster untuk profil rasa yang jujur.</p>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6 text-center d-flex flex-column align-items-center">
+                        <div class="step-circle rounded-circle rough-border font-headline-xl">3</div>
+                        <h4 class="font-headline-md text-primary-custom mb-2 italic">Istirahat Tenang</h4>
+                        <p class="font-caption text-on-surface-variant-custom leading-relaxed mb-0">Biji kopi diistirahatkan dalam wadah kedap udara hingga mencapai puncak kematangannya.</p>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6 text-center d-flex flex-column align-items-center">
+                        <div class="step-circle rounded-circle rough-border font-headline-xl">4</div>
+                        <h4 class="font-headline-md text-primary-custom mb-2 italic">Kemasan Tulus</h4>
+                        <p class="font-caption text-on-surface-variant-custom leading-relaxed mb-0">Dikemas segera dengan katup satu arah untuk mengantarkan aroma ke meja Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials (Paper Cards) -->
+        <section id="testimonials-section" class="py-5 bg-surface-custom">
+            <div class="container-fluid max-w-container-max padding-desktop">
+                <h2 class="font-headline-xl text-primary-custom text-center mb-5 italic">Kesan dari Penikmat Senja</h2>
+                
+                <div class="row g-4">
+                    <!-- Testimonial 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-4 p-md-5 bg-surface-lowest rough-border shadow-sm italic text-on-surface-variant-custom position-relative h-100 d-flex flex-column justify-content-between">
+                            <span class="material-symbols-outlined testimonial-quote-icon fs-1">format_quote</span>
+                            <p class="mb-4 pt-3 leading-relaxed">"Kopi Gayo ini membawa saya kembali ke perbukitan Aceh. Aromanya sangat jujur dan pengemasannya terasa begitu personal."</p>
+                            <div class="d-flex align-items-center gap-3 border-top border-outline-variant-custom pt-3 mt-auto">
+                                <div class="testimonial-avatar rounded-circle rough-border">
+                                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtFANbZuDtrxh_qt_QuXuHxY4Qn8wdjVriOvyf83pmw6MS3rni1UVUJjrmrD4KG4dIFio6zrc-IusVt3i45q15pJZp033EcfMjFzvF6Qmgyy0VKpRsAUaD07ey096lF4Yla-f38W1T7MrH8O_tbwXYRZ7eSm1voE-1_rUHaPqMQ5d2ei9-oRivyHISrRr_EXeS7OSMURADivrK389_W4BJ2_8p6V_KLncAFZTVmIa1aApvm0KMJOho" alt="Siti Rahma" loading="lazy">
+                                </div>
+                                <div>
+                                    <p class="font-headline-md fs-6 mb-0 text-primary-custom not-italic fw-bold">Siti Rahma</p>
+                                    <p class="font-caption text-secondary-custom mb-0 not-italic italic">Penyeduh Rumahan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-4 p-md-5 bg-surface-lowest rough-border shadow-sm italic text-on-surface-variant-custom position-relative h-100 d-flex flex-column justify-content-between">
+                            <span class="material-symbols-outlined testimonial-quote-icon fs-1">format_quote</span>
+                            <p class="mb-4 pt-3 leading-relaxed">"Tekstur rasa Toraja-nya sangat kaya. Terlihat sekali proses sangrainya dilakukan dengan penuh perhatian dan ketelitian."</p>
+                            <div class="d-flex align-items-center gap-3 border-top border-outline-variant-custom pt-3 mt-auto">
+                                <div class="testimonial-avatar rounded-circle rough-border">
+                                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy86975bWAn464ItZE6FPlhqrsA4QedwmEhcRkn2q4maM82da60Rj-_lOJJlzSfhXFMoEB5OVxN__Eo55xNpi79Z1PvFjmO6O2cbEk2ZC9coZAYjWmMAdcUP-SSChTqKTCmL_eyx3bXSUR6RRuAga2rLKCVPz3go9f0smkIHKlzesJ3YZfUExq4bR-x5Yp_212S29KAL5x0MzR0yi0aItaEeSf4Xf6nV5LxEIC59QB-bCp83LOujsN" alt="Andi Wijaya" loading="lazy">
+                                </div>
+                                <div>
+                                    <p class="font-headline-md fs-6 mb-0 text-primary-custom not-italic fw-bold">Andi Wijaya</p>
+                                    <p class="font-caption text-secondary-custom mb-0 not-italic italic">Penjelajah Rasa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-4 p-md-5 bg-surface-lowest rough-border shadow-sm italic text-on-surface-variant-custom position-relative h-100 d-flex flex-column justify-content-between">
+                            <span class="material-symbols-outlined testimonial-quote-icon fs-1">format_quote</span>
+                            <p class="mb-4 pt-3 leading-relaxed">"Layanan yang sangat hangat. Saya merasa bukan hanya membeli kopi, tapi juga mendukung keberlanjutan tradisi lokal."</p>
+                            <div class="d-flex align-items-center gap-3 border-top border-outline-variant-custom pt-3 mt-auto">
+                                <div class="testimonial-avatar rounded-circle rough-border">
+                                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdyb--t-0V6Oay-qbR_F_pqs6JyBXR4NCUorkk1IY_JsjS8tbHP1kNFG_QiOIWPnH5-7hOwj4yMcPzD7oA-7s4getlI8L0KBsonhpFLvI-G7I1eI1zyKkK3U0-cfXSlKW3UmYtLHMcStkaCxug6s9BinSJ3h8_F2XGRi3xfctlZzxC5leE3drwk89jNorqSPAlZfGzleRYR9Fd2yCjOcFD94hvDYpsHDaGL7GaMXYuPsc2Eha6zwLi" alt="Budi Santoso" loading="lazy">
+                                </div>
+                                <div>
+                                    <p class="font-headline-md fs-6 mb-0 text-primary-custom not-italic fw-bold">Budi Santoso</p>
+                                    <p class="font-caption text-secondary-custom mb-0 not-italic italic">Seniman Visual</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section (Wood Backdrop) -->
+        <section id="kisah-kami-section" class="py-5 bg-primary-container-custom wood-texture border-top border-bottom border-outline-custom">
+            <div class="container-fluid max-w-container-max padding-desktop text-center text-white py-4">
+                <h2 class="font-headline-xl text-white mb-3 italic">Ikuti Jejak Sangrai Kami</h2>
+                <p class="font-body-md text-white-50 max-w-2xl mx-auto mb-5 italic">Jadilah bagian dari perjalanan kami mencari biji kopi langka dan dapatkan kabar terbaru langsung dari kebun.</p>
+                
+                <form id="newsletter-form" class="row justify-content-center g-3 max-w-xl mx-auto">
+                    <div class="col-md-8">
+                        <input class="form-control px-4 py-3 bg-dark bg-opacity-25 border border-outline-variant-custom text-white placeholder-white-50 italic" placeholder="Alamat surat elektronik Anda" type="email" required aria-label="Alamat email untuk newsletter">
+                    </div>
+                    <div class="col-md-4">
+                        <button type="submit" class="btn btn-custom-secondary w-100 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold">Daftar Sekarang</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Rustic Finish) -->
+    <footer class="bg-surface-low border-top border-outline-variant-custom position-relative overflow-hidden py-5">
+        <div class="container-fluid max-w-container-max padding-desktop">
+            <div class="row py-5 g-5">
+                <div class="col-lg-5">
+                    <a class="font-headline-xl italic text-primary-custom text-decoration-none d-block mb-4" href="#">Kopi Senja</a>
+                    <p class="text-on-surface-variant-custom font-body-md leading-loose italic mb-4">Merayakan setiap jengkal tanah Nusantara melalui ritual kopi yang jujur, hangat, dan berkelanjutan.</p>
+                    <div class="d-flex gap-4 text-secondary-custom">
+                        <a class="hover:scale-110 transition-transform text-secondary-custom" href="#" aria-label="Website Kopi Senja"><span class="material-symbols-outlined fs-4">public</span></a>
+                        <a class="hover:scale-110 transition-transform text-secondary-custom" href="mailto:halo@kopisenja.id" aria-label="Email Kopi Senja"><span class="material-symbols-outlined fs-4">alternate_email</span></a>
+                        <a class="hover:scale-110 transition-transform text-secondary-custom" href="tel:+628123456789" aria-label="Telepon Kopi Senja"><span class="material-symbols-outlined fs-4">call</span></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <div class="row g-4 justify-content-lg-end">
+                        <div class="col-sm-6 col-md-5">
+                            <h5 class="fw-bold text-primary-custom mb-4 text-uppercase tracking-widest text-sm">Navigasi</h5>
+                            <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#pilihan-rasa-section">Sangrai Tangan</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#how-brewed-section">Alat Seduh</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#origin-section">Kriya &amp; Souvenir</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#testimonials-section">Catatan Rasa</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6 col-md-5">
+                            <h5 class="fw-bold text-primary-custom mb-4 text-uppercase tracking-widest text-sm">Tentang</h5>
+                            <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#">Akar Kami</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#">Kontak Personal</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#">Privasi</a></li>
+                                <li><a class="text-on-surface-variant-custom hover:text-secondary-custom text-decoration-none font-body-md italic" href="#">Ketentuan</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-top border-outline-variant-custom border-opacity-10 py-4 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="font-caption text-on-surface-variant-custom italic mb-3 mb-md-0">© 2026 Kopi Senja. Tradisi Nusantara dalam Setiap Tegukan.</p>
+                <div class="d-flex gap-4 text-on-surface-variant-custom opacity-50">
+                    <span class="material-symbols-outlined" title="Pembayaran Digital">payments</span>
+                    <span class="material-symbols-outlined" title="Transfer Bank">account_balance</span>
+                    <span class="material-symbols-outlined" title="Pengiriman Cepat">local_shipping</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Offcanvas Keranjang Belanja (Cart) -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header">
+            <h4 class="offcanvas-title font-headline-md italic text-primary-custom" id="cartOffcanvasLabel">Keranjang Belanja</h4>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <div id="cart-items-container" class="flex-grow-1 overflow-auto pe-1">
+                <!-- Dynamic Item List Renders Here -->
+            </div>
+            
+            <div id="cart-action-container" class="border-top border-outline-variant-custom pt-4 mt-3 d-none">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <span class="font-body-lg text-primary-custom fw-bold">Total Harga:</span>
+                    <span class="font-headline-md text-secondary-custom fs-5 fw-bold" id="cart-subtotal-val">Rp 0</span>
+                </div>
+                <button class="btn btn-custom-secondary w-100 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold mb-2" data-bs-toggle="modal" data-bs-target="#paymentModal" data-bs-dismiss="offcanvas">
+                    Lanjutkan Pembayaran
+                </button>
+                <button class="btn btn-link text-decoration-none text-muted w-100 text-center font-caption" data-bs-dismiss="offcanvas">
+                    Kembali Belanja
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Akun (Login & Register) -->
+    <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h4 class="modal-title font-headline-md italic text-primary-custom" id="accountModalLabel">Gerbang Penikmat Senja</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <!-- Nav Tabs -->
+                    <ul class="nav nav-tabs nav-tabs-custom mb-4 justify-content-center" id="accountTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-pane" type="button" role="tab" aria-controls="login-pane" aria-selected="true">Masuk</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register-pane" type="button" role="tab" aria-controls="register-pane" aria-selected="false">Daftar Akun</button>
+                        </li>
+                    </ul>
+                    
+                    <div class="tab-content" id="accountTabsContent">
+                        <!-- Login Form Pane -->
+                        <div class="tab-pane fade show active" id="login-pane" role="tabpanel" aria-labelledby="login-tab">
+                            <form id="login-form">
+                                <div class="mb-3">
+                                    <label for="login-email" class="form-label font-label-md text-primary-custom mb-1">Email</label>
+                                    <input type="email" class="form-control" id="login-email" required placeholder="nama@email.com">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="login-password" class="form-label font-label-md text-primary-custom mb-1">Kata Sandi</label>
+                                    <input type="password" class="form-control" id="login-password" required placeholder="••••••••">
+                                </div>
+                                <button type="submit" class="btn btn-custom-secondary w-100 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold">Masuk</button>
+                            </form>
+                        </div>
+                        
+                        <!-- Register Form Pane -->
+                        <div class="tab-pane fade" id="register-pane" role="tabpanel" aria-labelledby="register-tab">
+                            <form id="register-form">
+                                <div class="mb-3">
+                                    <label for="register-name" class="form-label font-label-md text-primary-custom mb-1">Nama Lengkap</label>
+                                    <input type="text" class="form-control" id="register-name" required placeholder="Nama Anda">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="register-email" class="form-label font-label-md text-primary-custom mb-1">Email</label>
+                                    <input type="email" class="form-control" id="register-email" required placeholder="nama@email.com">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="register-password" class="form-label font-label-md text-primary-custom mb-1">Kata Sandi Baru</label>
+                                    <input type="password" class="form-control" id="register-password" required placeholder="Minimal 8 karakter">
+                                </div>
+                                <button type="submit" class="btn btn-custom-secondary w-100 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold">Daftar</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Pembayaran -->
+    <div class="modal fade" id="paymentModal" tabindex="-1" aria-labelledby="paymentModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h4 class="modal-title font-headline-md italic text-primary-custom" id="paymentModalLabel">Formulir Pembayaran</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="payment-form" novalidate>
+                        <div class="mb-3">
+                            <label for="pay-name" class="form-label font-label-md text-primary-custom mb-1">Nama Lengkap Penerima</label>
+                            <input type="text" class="form-control" id="pay-name" required placeholder="Nama Penerima">
+                        </div>
+                        <div class="mb-3">
+                            <label for="pay-phone" class="form-label font-label-md text-primary-custom mb-1">Nomor Telepon</label>
+                            <input type="tel" class="form-control" id="pay-phone" required placeholder="0812xxxxxxxx">
+                        </div>
+                        <div class="mb-3">
+                            <label for="pay-address" class="form-label font-label-md text-primary-custom mb-1">Alamat Lengkap Pengiriman</label>
+                            <textarea class="form-control" id="pay-address" rows="3" required placeholder="Jl. Raya Kopi No. 12, Jakarta Selatan"></textarea>
+                        </div>
+                        <div class="mb-4">
+                            <label for="pay-method" class="form-label font-label-md text-primary-custom mb-1">Metode Pembayaran</label>
+                            <select class="form-select" id="pay-method" required>
+                                <option value="" disabled selected>Pilih Metode Pembayaran</option>
+                                <option value="transfer">Transfer Bank (Mandiri, BCA, BNI)</option>
+                                <option value="ewallet">E-Wallet (GoPay, OVO, Dana)</option>
+                                <option value="cod">Bayar di Tempat (COD)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="p-3 bg-surface-low border border-outline-variant-custom mb-4 rounded-sm">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="font-body-md text-primary-custom fw-bold">Total Pembayaran:</span>
+                                <span class="font-headline-md text-secondary-custom fs-5 fw-bold" id="payment-total-val">Rp 0</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-custom-secondary w-100 py-3 rough-border text-uppercase tracking-widest text-sm fw-bold">Konfirmasi Pembayaran</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Peta Origin Interaktif Kopi Nusantara -->
+    <div class="modal fade" id="originMapModal" tabindex="-1" aria-labelledby="originMapModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-lg-down">
+            <div class="modal-content bg-surface-custom rough-border overflow-hidden">
+                <div class="modal-header border-bottom border-outline-variant-custom pb-3">
+                    <div>
+                        <h4 class="modal-title font-headline-md italic text-primary-custom d-flex align-items-center gap-2 mb-1" id="originMapModalLabel">
+                            <span class="material-symbols-outlined text-secondary-custom">map</span> Jelajah Peta Origin Kopi Nusantara
+                        </h4>
+                        <p class="font-caption text-on-surface-variant-custom italic mb-0">Klik penanda lokasi pada peta atau daftar di samping untuk menelusuri kisah dan karakter rasa kopi dari tiap kebun.</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup Peta"></button>
+                </div>
+                <div class="modal-body p-3 p-md-4 wood-texture">
+                    <div class="row g-4">
+                        <!-- Sidebar List Origin -->
+                        <div class="col-lg-3 col-md-4 order-2 order-md-1">
+                            <div class="sidebar-origin-wrapper bg-surface-lowest p-3 rough-border h-100 shadow-sm">
+                                <h5 class="font-headline-md fs-6 text-primary-custom mb-3 italic d-flex align-items-center gap-2 border-bottom border-outline-variant-custom pb-2">
+                                    <span class="material-symbols-outlined text-secondary-custom text-sm">nature_people</span> Kebun Origin
+                                </h5>
+                                <div class="origin-sidebar-list d-flex flex-column gap-2" id="origin-sidebar-container">
+                                    <!-- Dynamic items rendered via script.js -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Map Canvas Container -->
+                        <div class="col-lg-5 col-md-8 order-1 order-md-2">
+                            <div class="map-viewport-wrapper rough-border position-relative overflow-hidden bg-surface-container-low p-2 p-md-3 shadow-sm h-100 d-flex flex-column justify-content-between">
+                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
+                                    <span class="font-caption text-secondary-custom italic fw-bold d-inline-flex align-items-center gap-1">
+                                        <span class="material-symbols-outlined text-xs">explore</span> Kepulauan Nusantara
+                                    </span>
+                                    <span class="font-caption text-muted italic">Sumber peta: <a href="https://magnific.com" target="_blank" rel="noopener noreferrer" class="text-secondary-custom text-decoration-none fw-bold">magnific.com</a></span>
+                                </div>
+                                <div class="map-canvas-container position-relative flex-grow-1 d-flex align-items-center justify-content-center" id="map-canvas-container">
+                                    <!-- SVG Map and Markers rendered dynamically via script.js -->
+                                </div>
+                                <div class="font-caption text-muted italic d-flex flex-column flex-sm-row justify-content-between align-items-center mt-2 border-top border-outline-variant-custom pt-2 px-1 gap-1">
+                                    <span><span class="material-symbols-outlined text-xs align-middle me-1">touch_app</span> Interaktif • Klik lokasi untuk detail</span>
+                                    <span><span class="material-symbols-outlined text-xs align-middle me-1">info</span> Peta diambil dari <a href="https://magnific.com" target="_blank" rel="noopener noreferrer" class="text-secondary-custom font-weight-bold text-decoration-underline">magnific.com</a></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Origin Detail Panel -->
+                        <div class="col-lg-4 col-12 order-3">
+                            <div class="origin-detail-panel rough-border bg-surface-lowest p-3 p-md-4 h-100 d-flex flex-column justify-content-between shadow-sm" id="origin-detail-container">
+                                <!-- Dynamic detail content rendered via script.js -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container untuk Notifikasi Pembayaran -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+        <div id="paymentToast" class="toast align-items-center text-white border-0 rough-border" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center gap-2 py-3 px-4">
+                    <span class="material-symbols-outlined fs-4" id="toast-icon">check_circle</span>
+                    <span class="font-body-md fw-bold" id="toast-message">Pembayaran Berhasil!</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-3 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS CDN (including Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Custom Application Logic -->
+    <script src="script.js" defer></script>
+</body>
+</html>
